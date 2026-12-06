@@ -2,7 +2,7 @@
 
 ## Reflection Questions
 
-### 1. The Crosswalk - Safaa Mahbub
+### 1. The Crosswalk 
 
 Which names failed to match, how did you fix them, and what would have happened to your answers if one ACC school had gone unmatched?
 
