@@ -10,7 +10,7 @@ Which names failed to match, how did you fix them, and what would have happened 
 
 **Response:**
 
-[Write your response here.]
+When matching ESPN team names with Bart Torvik team names, **8** ESPN team names initially failed to match after normalization: Adams State, American University, Loyola Maryland, Miami, Ole Miss, Texas A&M-Corpus Christi, UAlbany, and UConn. To address these mismatches, we manually mapped seven teams to their corresponding Torvik names: American University to American, Loyola Maryland to Loyola MD, Miami to Miami FL, Ole Miss to Mississippi, Texas A&M-Corpus Christi to Texas A&M Corpus Chris, UAlbany to Albany, and UConn to Connecticut. Adams State remained unmatched because it was not included in Bart Torvik's dataset of 365 Division I teams. After applying these corrections, all 18 ACC teams had matching records in the crosswalk. If an ACC school had remained unmatched, its ESPN game results could not have been properly connected to its Torvik ratings. This would have affected analyses involving efficiency margins, strength of schedule, and other comparisons between game results and team ratings.
 
 ### 2. A Pipeline Decision
 
