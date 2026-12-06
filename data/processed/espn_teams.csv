@@ -26,6 +26,7 @@ team_id,espn_name,display_name
 2154,Coppin State,Coppin State Eagles
 172,Cornell,Cornell Big Red
 156,Creighton,Creighton Bluejays
+2168,Dayton,Dayton Flyers
 305,DePaul,DePaul Blue Demons
 2182,Drexel,Drexel Dragons
 150,Duke,Duke Blue Devils
@@ -119,6 +120,7 @@ team_id,espn_name,display_name
 284,Stonehill,Stonehill Skyhawks
 183,Syracuse,Syracuse Orange
 2628,TCU,TCU Horned Frogs
+2627,Tarleton State,Tarleton State Texans
 2633,Tennessee,Tennessee Volunteers
 251,Texas,Texas Longhorns
 245,Texas A&M,Texas A&M Aggies
@@ -130,6 +132,7 @@ team_id,espn_name,display_name
 300,UC Irvine,UC Irvine Anteaters
 2116,UCF,UCF Knights
 41,UConn,UConn Huskies
+2349,UMass Lowell,UMass Lowell River Hawks
 2427,UNC Asheville,UNC Asheville Bulldogs
 2439,UNLV,UNLV Rebels
 30,USC,USC Trojans
