@@ -16,7 +16,7 @@ Choose one decision, such as how you handled unrated opponents, how you estimate
 
 **Response:**
 
-[Write your response here.]
+One decision we made was to convert the game dates from UTC to Eastern time. ESPN provides game start times in UTC, which means that some evening games show up as being played the next day. When we collected data from November 1 to December 4, we found that 115 out of 164 games had a different date after converting to Eastern time. We could have kept the original UTC dates, but this would have caused some games to be grouped under the wrong day and could have affected which Torvik ratings we used to predict game outcomes. We decided to use Eastern time so that our game dates would be accurate and consistent throughout the project.
 
 ### 3. Trust
 
