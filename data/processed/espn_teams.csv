@@ -8,6 +8,7 @@ team_id,espn_name,display_name
 349,Army,Army Black Knights
 2,Auburn,Auburn Tigers
 2050,Ball State,Ball State Cardinals
+2065,Bethune-Cookman,Bethune-Cookman Wildcats
 103,Boston College,Boston College Eagles
 2083,Bucknell,Bucknell Bison
 2084,Buffalo,Buffalo Bulls
@@ -21,6 +22,7 @@ team_id,espn_name,display_name
 2132,Cincinnati,Cincinnati Bearcats
 228,Clemson,Clemson Tigers
 324,Coastal Carolina,Coastal Carolina Chanticleers
+2142,Colgate,Colgate Raiders
 38,Colorado,Colorado Buffaloes
 36,Colorado State,Colorado State Rams
 2154,Coppin State,Coppin State Eagles
@@ -39,6 +41,7 @@ team_id,espn_name,display_name
 57,Florida,Florida Gators
 50,Florida A&M,Florida A&M Rattlers
 52,Florida State,Florida State Seminoles
+45,George Washington,George Washington Revolutionaries
 46,Georgetown,Georgetown Hoyas
 61,Georgia,Georgia Bulldogs
 290,Georgia Southern,Georgia Southern Eagles
@@ -53,6 +56,8 @@ team_id,espn_name,display_name
 96,Kentucky,Kentucky Wildcats
 99,LSU,LSU Tigers
 322,Lafayette,Lafayette Leopards
+2330,Le Moyne,Le Moyne Dolphins
+112358,Long Island University,Long Island University Sharks
 97,Louisville,Louisville Cardinals
 2352,Loyola Maryland,Loyola Maryland Greyhounds
 2363,Manhattan,Manhattan Jaspers
@@ -87,11 +92,13 @@ team_id,espn_name,display_name
 77,Northwestern,Northwestern Wildcats
 87,Notre Dame,Notre Dame Fighting Irish
 2473,Oakland,Oakland Golden Grizzlies
+194,Ohio State,Ohio State Buckeyes
 201,Oklahoma,Oklahoma Sooners
 197,Oklahoma State,Oklahoma State Cowboys
 295,Old Dominion,Old Dominion Monarchs
 145,Ole Miss,Ole Miss Rebels
 198,Oral Roberts,Oral Roberts Golden Eagles
+279,Pacific,Pacific Tigers
 213,Penn State,Penn State Nittany Lions
 221,Pittsburgh,Pittsburgh Panthers
 2501,Portland,Portland Pilots
@@ -102,6 +109,7 @@ team_id,espn_name,display_name
 257,Richmond,Richmond Spiders
 2520,Rider,Rider Broncs
 164,Rutgers,Rutgers Scarlet Knights
+2545,SE Louisiana,SE Louisiana Lions
 2565,SIU Edwardsville,SIU Edwardsville Cougars
 2567,SMU,SMU Mustangs
 16,Sacramento State,Sacramento State Hornets
@@ -130,12 +138,15 @@ team_id,espn_name,display_name
 2653,Troy,Troy Trojans
 399,UAlbany,UAlbany Great Danes
 300,UC Irvine,UC Irvine Anteaters
+27,UC Riverside,UC Riverside Highlanders
 2116,UCF,UCF Knights
 41,UConn,UConn Huskies
 2349,UMass Lowell,UMass Lowell River Hawks
 2427,UNC Asheville,UNC Asheville Bulldogs
+2430,UNC Greensboro,UNC Greensboro Spartans
 2439,UNLV,UNLV Rebels
 30,USC,USC Trojans
+2636,UTSA,UTSA Roadrunners
 254,Utah,Utah Utes
 328,Utah State,Utah State Aggies
 3101,Utah Tech,Utah Tech Trailblazers
