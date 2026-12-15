@@ -26,13 +26,17 @@ If your pipeline ran automatically every morning for the rest of the season, wha
 
 [Write your response here.]
 
-### 4. Your Numbers and Torvik's
+### 4. Your Numbers and Torvik's - Samikksha Kumar
 
 Describe a place where your own calculation and Torvik's rating told different stories. Which did you believe, and why?
 
 **Response:**
 
-[Write your response here.]
+One team that stood out to me was Louisville. When I calculated each team's winning percentage, Louisville had won only 7 of its 11 games, giving it a winning percentage of 63.64%. Based on its record alone, I would not have expected Louisville to have the fourth highest efficiency margin in the ACC.
+
+I noticed a similar difference when comparing our calculated offensive and defensive efficiencies with Torvik's adjusted ratings. Louisville scored 116.90 points and allowed 106.01 points per 100 possessions based on our calculations. Torvik's adjusted ratings showed that Louisville scored 121.03 points and allowed 97.57 points per 100 possessions against an average opponent.
+
+After looking at the strength of schedule analysis, this difference made more sense to me. Louisville had the highest average opponent Barthag in the ACC at 0.7248. Since Louisville consistently faced relatively strong opponents, I would trust Torvik's adjusted ratings more when comparing Louisville's overall ability with other teams. Our calculations were still useful for understanding what actually happened in those games, but they did not account for differences in the difficulty of each team's schedule.
 
 ### 5. Teamwork
 
