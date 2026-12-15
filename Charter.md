@@ -19,7 +19,7 @@ The project uses Python for data collection and processing, SQLite for data stor
 
 | Team Member | Responsibilities |
 |---|---|
-| Member 1: Safaa Mahbub | Bart Torvik CSV collection, data cleaning, team name crosswalk, ratings snapshots |
+| Member 1: Safaa Mahbub | Repo Setup, directories setup, Bart Torvik CSV collection, data cleaning, team name crosswalk, ratings snapshots |
 | Member 2: Norah Munoz | ESPN API collection, scoreboard data, game summaries, player box scores, data transformation |
 | Member 3: Samikksha Kumar | SQLite database design, table creation, SQL queries, data analysis, Charts 1–4 |
 | Member 4: Prabhnoor Kaur | FastAPI development, API endpoints, PythonAnywhere deployment |
@@ -76,8 +76,7 @@ ACC-Reality-Check/
 │   │
 │   └── processed/
 │
-├── notebooks/
-│   └── acc_reality_check.ipynb
+├── acc_reality_check.ipynb
 │
 ├── api/
 │   ├── main.py
