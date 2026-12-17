@@ -45,3 +45,19 @@ How did your team divide the work, and what would you change with another week?
 **Response:**
 
 [Write your response here.]
+
+
+
+### The published API
+
+**Live API:** https://prabhnoor14.pythonanywhere.com (docs at /docs)
+
+Built with FastAPI and hosted on PythonAnywhere, using the data in acc.db.
+
+| Route | What it returns |
+|---|---|
+| /teams | All 18 ACC teams: record, efficiency margin, average opponent Barthag, label |
+| /teams/{team} | One team's summary and last five games (404 if not found) |
+| /games?date=YYYY-MM-DD | Games on that Eastern date |
+| /matchup?a=...&b=... | Both teams' ratings and the favorite |
+| /leaders?stat=... | Top ACC players per game (400 if stat is invalid) |
