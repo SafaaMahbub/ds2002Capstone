@@ -61,3 +61,5 @@ Built with FastAPI and hosted on PythonAnywhere, using the data in acc.db.
 | /games?date=YYYY-MM-DD | Games on that Eastern date |
 | /matchup?a=...&b=... | Both teams' ratings and the favorite |
 | /leaders?stat=... | Top ACC players per game (400 if stat is invalid) |
+
+The API is a Python file, main.py, that answers each route by running a SQL query on our acc.db database and sending back the result as JSON. It was uploaded to PythonAnywhere with a copy of the database, so it keeps working without contacting ESPN or Torvik.
