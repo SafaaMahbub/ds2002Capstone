@@ -18,13 +18,13 @@ Choose one decision, such as how you handled unrated opponents, how you estimate
 
 One decision we made was to convert the game dates from UTC to Eastern time. ESPN provides game start times in UTC, which means that some evening games show up as being played the next day. When we collected data from November 1 to December 12, we found that 129 out of 202 games had a different date after converting to Eastern time. We could have kept the original UTC dates, but this would have caused some games to be grouped under the wrong day and could have affected which Torvik ratings we used to predict game outcomes. We decided to use Eastern time so that our game dates would be accurate and consistent throughout the project.
 
-### 3. Trust
+### 3. Trust - Prabhnoor Kaur
 
 If your pipeline ran automatically every morning for the rest of the season, what would break first, and how would you find out?
 
 **Response:**
 
-[Write your response here.]
+I think the Torvik download would break first if our pipeline ran automatically every morning. When we tried downloading the Torvik CSV from Colab, the site returned a 403 error even though the link worked in a browser. We had to manually save and upload each snapshot, so an automatic run could miss a day, and we can't get that data back later. This would affect Question 6. ESPN could also cause issues because its JSON is undocumented and its structure could change. The API could also become outdated if no one uploads a new acc.db to PythonAnywhere and reloads it. If the database is missing, every route fails. We could catch these issues by checking row counts and snapshot dates after each run, keeping our assertions for missing fields, and testing /games with yesterday's date after each upload.
 
 ### 4. Your Numbers and Torvik's - Samikksha Kumar
 
