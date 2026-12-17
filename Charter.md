@@ -164,7 +164,7 @@ The project publishes its findings through a FastAPI application deployed using 
 
 The API reads from the completed SQLite database and does not make external requests to ESPN or Bart Torvik.
 
-**Live API:** [Insert PythonAnywhere URL]
+**Live API:** https://prabhnoor14.pythonanywhere.com
 
 **Available endpoints:**
 
