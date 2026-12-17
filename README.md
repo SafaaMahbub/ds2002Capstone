@@ -44,9 +44,7 @@ How did your team divide the work, and what would you change with another week?
 
 **Response:**
 
-[Write your response here.]
-
-
+We split the work by stage of the pipeline. One teammate collected the Torvik ratings and built the team-name crosswalk, another handled the ESPN data, another built the database, queries, and charts, and the last built and deployed the API. With another week, we would start saving Torvik snapshots earlier in November so Question 6 could cover more of the season. We would also combine the notebook sections sooner and agree on data cutoff dates from the start. This would make the final run cleaner and ensure all our results used the same data.
 
 ### The published API
 
