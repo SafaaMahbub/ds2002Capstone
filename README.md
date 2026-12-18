@@ -55,7 +55,7 @@ The SQLite database is stored in `database/acc.db` and contains six tables.
 ## Presentation
 
 - [Presentation Slides](https://docs.google.com/presentation/d/1PHvT5--OvgZJnXrb2Xmw2H-9Pi7uzj045Hef2YtW1Ok/edit)
-- [Presentation Video:](https://drive.google.com/file/d/1MHevsoOCcun6-JKOw3B3rHdv-OUuhrJ9/view?usp=sharing)
+- [Presentation Video](https://drive.google.com/file/d/1MHevsoOCcun6-JKOw3B3rHdv-OUuhrJ9/view?usp=sharing)
 
 ## 11. Key Findings
 
