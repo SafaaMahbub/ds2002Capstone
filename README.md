@@ -1,4 +1,64 @@
-# ds2002Capstone
+# DS 2002 Capstone: ACC Reality Check
+
+Our project combines ESPN game results and player statistics with Bart Torvik basketball ratings to evaluate whether the records of all 18 ACC men's basketball teams accurately reflect their performance.
+
+## Team Members and Responsibilities
+
+| Team Member | Responsibilities |
+|---|---|
+| Safaa Mahbub | Torvik data collection, cleaning, ratings snapshots, and team-name crosswalk |
+| Norah Munoz | ESPN API collection, game summaries, player box scores, and data transformation |
+| Samikksha Kumar | SQLite database design, SQL queries, data analysis, and Charts 1–4 |
+| Prabhnoor Kaur | FastAPI development, API endpoints, and PythonAnywhere deployment |
+
+## Data Sources
+
+### Bart Torvik
+
+- [Basketball Ratings CSV](https://barttorvik.com/2027_team_results.csv)
+- Snapshot dates: December 1 and December 5–14, 2026.
+- Total snapshots: 11
+- Each snapshot contains 365 Division I teams.
+
+### ESPN Men's College Basketball API
+
+- [Scoreboard API](https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard)
+- [Game Summary API](https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary)
+- Game coverage: November 1 through December 12, 2026.
+- Total completed games: 202
+
+## How to Run the Notebook
+
+1. Open the .ipynb notebook in this repository.
+2. Click the Open in Colab button.
+3. Connect to a Python runtime.
+4. Select Runtime > Run all.
+5. Allow all cells to finish executing in order.
+
+The notebook clones the GitHub repository, reads the saved Torvik snapshots, and uses cached ESPN responses when available. It retrieves missing ESPN responses, cleans and transforms the data, populates the SQLite database, executes six analytical SQL queries, and generates four visualizations.
+
+An internet connection is required to access the repository, retrieve any missing data, and call the published API.
+
+## Database Structure
+
+The SQLite database is stored in `database/acc.db` and contains six tables.
+
+| Table | Description | Row Count |
+|---|---|---:|
+| teams | Unique teams appearing in the ESPN dataset | 166 |
+| team_crosswalk | Matches between ESPN and Torvik team names | 166 |
+| ratings | Historical Torvik ratings by team and snapshot date | 4,015 |
+| games | Completed games and final scores | 202 |
+| team_games | Team-level statistics for each game | 404 |
+| player_games | Individual player statistics for each game | 4,383 |
+
+## Presentation
+
+- [Presentation Slides](https://docs.google.com/presentation/d/1PHvT5--OvgZJnXrb2Xmw2H-9Pi7uzj045Hef2YtW1Ok/edit)
+- Presentation Video: Coming soon
+
+
+Step 2 — Commit changes
 
 ## Reflection Questions
 
