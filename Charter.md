@@ -225,18 +225,18 @@ http://127.0.0.1:8000/docs
 
 ## 11. Key Findings
 
-*To be completed after the SQL analysis.*
+*The full answers, with queries and charts, are in section 4 of the notebook.*
 
-- **Record vs. Rating:** [Insert findings]
-- **Strength of Opponents:** [Insert findings]
-- **Close Games and Recent Form:** [Insert findings]
-- **Pace and Efficiency:** [Insert findings]
-- **Leading Scorers:** [Insert findings]
-- **Rating Predictions:** [Insert findings]
+- **Record vs. Rating:** Virginia and Pittsburgh both won 10 of 11 games, but Virginia's efficiency margin (27.28) was far higher than Pittsburgh's (13.85). Duke had the highest margin in the ACC (28.22).
+- **Strength of Opponents:** Louisville faced the strongest opponents (average opponent Barthag 0.7248) and Syracuse the weakest (0.4222).
+- **Close Games and Recent Form:** Notre Dame and SMU each won three close games. Syracuse improved the most over the season (11.6 to 18.4 points of average margin), and Virginia Tech declined the most (21.0 to 0.8).
+- **Pace and Efficiency:** Georgia Tech played the fastest (74.71 possessions per game) and Boston College the slowest (63.60). Louisville's adjusted ratings were much better than its raw numbers because of its schedule.
+- **Leading Scorers:** Florida State depended on its top scorer the most (23.83% of team points) and Syracuse the least (14.04%).
+- **Rating Predictions:** The higher-rated team won 37 of 45 games (82.22%).
 
 ## 12. Reflection
 
-The following reflection questions are addressed by the team in the final notebook or in this README.
+The following reflection questions are addressed by the team in the final notebook and the README.
 
 1. **The Crosswalk:** Which team names initially failed to match, how were they corrected, and how would an unmatched ACC school affect the analysis?
 2. **A Pipeline Decision:** What data-processing decision did the team make, what alternatives existed, and how could those alternatives affect the results?
@@ -246,7 +246,7 @@ The following reflection questions are addressed by the team in the final notebo
 
 ## 13. Presentation
 
-**Presentation Video:** [Insert accessible video link]
+**Presentation Video:** https://drive.google.com/file/d/1MHevsoOCcun6-JKOw3B3rHdv-OUuhrJ9/view?usp=sharing
 
 The recorded presentation is no longer than eight minutes and includes contributions from every team member.
 
